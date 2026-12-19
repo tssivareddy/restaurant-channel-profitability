@@ -26,6 +26,18 @@ sustainable for the business.
 - **Commission stress test:** moving from 14% to 25% cuts simulated delivery profit from
   about £14.3k to about £11.2k on unchanged sales, against fixed costs of 44% of revenue.
 
+## Selected figures
+
+| Gross vs net margin by channel | Commission stress test |
+|---|---|
+| ![Gross vs net CM](figures/cm_gross_vs_net.png) | ![Delivery CM vs commission](figures/delivery_cm_vs_commission_rate.png) |
+
+| Digital revenue by source | P&L waterfall |
+|---|---|
+| ![Digital revenue by source](figures/digital_revenue_by_source.png) | ![P&L waterfall](figures/pnl_waterfall.png) |
+
+All charts are in [`figures/`](figures/).
+
 ## Methods
 Descriptive statistics, independent-samples t-test with Cohen's d, two-way ANOVA, OLS growth
 regressions, ARIMA(0,1,1) and Holt linear trend forecasting, and a
@@ -42,6 +54,7 @@ deterministic commission and delivery-mix scenario simulation.
 ## Repository layout
 ```
 notebooks/Analysis.ipynb          regressions, ANOVA, ARIMA, Holt forecast
+figures/                          charts used in the report and slides
 docs/channel_profitability_report.pdf        full written report
 docs/channel_profitability_presentation.pdf  presentation slides
 data/                             see data/README.md for how to obtain the data
